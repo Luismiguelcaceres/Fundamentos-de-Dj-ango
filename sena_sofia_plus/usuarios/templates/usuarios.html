@@ -7,10 +7,14 @@
 </head>
 <body>
 
-    <h1>LISTA DE USUARIOS</h1>
+    <h1>LISTA DE USUARIOS {{total_usuarios}}</h1>
     <ul>
         {% for usuario in usuarios_html %}
-            <li>{{ usuario.nombre }} {{ usuario.apellido }}</li>
+        <li>
+            <a href='{% url "detalle_usuario" usuario.id %}'> 
+                {{ usuario.nombre }} {{ usuario.apellido }} - {{ usuario.documento }}
+            </a>
+        </li>
         {% endfor %}
     </ul>
 </body>
