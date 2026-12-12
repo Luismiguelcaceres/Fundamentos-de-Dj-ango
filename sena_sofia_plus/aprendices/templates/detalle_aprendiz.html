@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <h1>Detalle del Aprendiz </h1>
+    <p><strong>nombre:</strong> {{ aprendiz_html.nombre }}</p>
+    <p><strong>apellido:</strong> {{ aprendiz_html.apellido }}</p>
+    <p><strong>correo:</strong> {{ aprendiz_html.correo}}</p>
+    <p><strong>telefono:</strong> {{ aprendiz_html.telefono }}</p>
+    <p><strong>direccion:</strong> {{ aprendiz_html.direccion }}</p>
+    <p><strong>programa:</strong> {{ aprendiz_html.programa }}</p>
+    <p><strong>ficha:</strong> {{ aprendiz_html.ficha }}</p>
+    <p><strong>competencias:</strong> {{ aprendiz_html.competencias }}</p>
+    <p><strong>resultados:</strong> {{ aprendiz_html.resultados }}</p>
+    <p><strong>fecha_inicio:</strong> {{ aprendiz_html.fecha_inicio }}</p>
+    <p><strong>fecha_fin:</strong> {{ aprendiz_html.fecha_fin }}</p>
+
+    <p><a href="{% url 'listar_aprendices' %}">Volver a la lista de aprendices</a></p>
+</body>
+</html> 

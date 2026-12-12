@@ -12,7 +12,7 @@
     <p><strong>correo:</strong> {{ usuario_html.correo}}</p>
     <p><strong>telefono:</strong> {{ usuario_html.telefono }}</p>
     <p><strong>direccion:</strong> {{ usuario_html.direccion }}</p>
-    <p><strong>estado:</strong> {{ usuario_html.estado|yesno:"Activo,Inactivo" }}</p>
+    <p><strong>estado:</strong> {{ usuario_html.estado|yesno:"Activo,Inactivo" }}</p>   
 
     <p><a href="{% url 'listar_usuarios' %}">Volver a la lista de usuarios</a></p>
 </body>
