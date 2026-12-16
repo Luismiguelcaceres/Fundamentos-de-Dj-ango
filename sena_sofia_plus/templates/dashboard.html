@@ -1,0 +1,28 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Dashboard</title>
+</head>
+<body>
+    <h1>Dashboard</h1>
+    <p>Total de usuarios: {{ total_usuarios }}</p>
+    <p>Usuarios activos: {{ usuarios_activos }}</p>
+    <p>Usuarios inactivos: {{ usuarios_inactivos }}</p>
+
+    <h3>Usuarios recientes:</h3>
+    <ul>
+        {% for usuario in usuarios_recientes %}
+            <li>{{ usuario.nombre }} - {{ usuario.estado }}</li>
+        {% endfor %}
+    </ul>
+
+    <h3>Todos los usuarios:</h3>
+    <ul>
+        {% for usuario in usuarios %}
+            <li>{{ usuario.nombre }} - {{ usuario.estado }}</li>
+        {% endfor %}
+    </ul>
+</body>
+</html>
